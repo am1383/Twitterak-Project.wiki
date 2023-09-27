@@ -1,0 +1,2 @@
+## What Is Twitterak?
+which is developed in C+Las language and with Qt framework, the purpose of this project is to practice and learn the concepts of object orientation and how to work with these concepts, which we witness this story in this project.
